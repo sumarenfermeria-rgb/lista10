@@ -359,6 +359,22 @@ footer img{height:36px;width:auto}
 .accesos li span{display:block;font-size:14.5px;color:var(--texto-2);line-height:1.35}
 .accesos li a:hover b{text-decoration:underline}
 .vacio-act{grid-column:1/-1;margin:0;color:var(--texto-2);font-weight:600}
+
+/* Acceso rápido arriba */
+.rapido{padding:22px 0 26px;background:var(--papel)}
+.rapido h2{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(22px,3vw,30px);color:var(--verde-osc);margin:0 0 4px;letter-spacing:-.01em}
+.rapido .sub-r{margin:0 0 14px;color:var(--texto-2);font-size:15px}
+.rapido .grid-r{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:700px){.rapido .grid-r{grid-template-columns:repeat(3,1fr);gap:12px}}
+@media (min-width:1000px){.rapido .grid-r{grid-template-columns:repeat(4,1fr);gap:14px}}
+.rapido a.tile{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #DCE8E0;border-radius:16px;padding:12px 14px;text-decoration:none;color:var(--texto);min-height:64px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.rapido a.tile:hover{transform:translateY(-2px);box-shadow:0 10px 22px -12px rgba(23,64,43,.35);border-color:#9FD3B5}
+.rapido .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;color:#fff;background:var(--verde)}
+.rapido .tile:nth-child(4n+2) .ic,.rapido .tile:nth-child(4n+4) .ic{background:var(--rojo)}
+.rapido .tile:nth-child(4n+3) .ic{background:#F2B632;color:#5A3D00}
+.rapido .t{display:block;font-weight:700;font-size:15px;line-height:1.2}
+.rapido .d{display:block;font-size:12.5px;color:var(--texto-2);line-height:1.25;margin-top:2px}
+@media (max-width:480px){.rapido .d{display:none}.rapido a.tile{padding:10px 12px;min-height:58px}.rapido .ic{width:38px;height:38px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -383,6 +399,24 @@ footer img{height:36px;width:auto}
   </div>
 </nav>
 <div class="vivo-bar"><b>¡GRACIAS POR EL APOYO!</b> Una gestión pensada para y por los estudiantes 💚</div>
+
+
+<section class="rapido" id="rapido" aria-label="Acceso rápido">
+  <div class="wrap">
+    <h2>Acceso rápido</h2>
+    <p class="sub-r">Tocá y entrás directo. ¿Buscás otra cosa? Mirá <a href="#accesos">todos los accesos</a>.</p>
+    <div class="grid-r">
+      <a class="tile" href="https://autogestion.sistemas.unam.edu.ar/" target="_blank" rel="noopener"><span class="ic">SIU</span><span><span class="t">SIU Guaraní</span><span class="d">Inscripciones y notas</span></span></a>
+      <a class="tile" href="https://aula.escenf.unam.edu.ar" target="_blank" rel="noopener"><span class="ic">AV</span><span><span class="t">Aula Virtual</span><span class="d">Campus de la Escuela</span></span></a>
+      <a class="tile" href="https://sites.google.com/view/sumar-enfermeria-telefonos/apuntes-sumar-enfermer%C3%ADa" target="_blank" rel="noopener"><span class="ic">AP</span><span><span class="t">Apuntes Sumar</span><span class="d">Material por año y materia</span></span></a>
+      <a class="tile" href="https://sites.google.com/view/sumar-enfermeria-telefonos/horarios" target="_blank" rel="noopener"><span class="ic">HO</span><span><span class="t">Horarios</span><span class="d">Cursada por año</span></span></a>
+      <a class="tile" href="correlativas.html"><span class="ic">CO</span><span><span class="t">Correlativas</span><span class="d">Qué necesitás para cursar</span></span></a>
+      <a class="tile" href="https://sites.google.com/view/sumar-enfermeria-telefonos/plan-de-estudio-2016" target="_blank" rel="noopener"><span class="ic">PE</span><span><span class="t">Plan de estudio</span><span class="d">Plan 2016</span></span></a>
+      <a class="tile" href="https://sites.google.com/view/sumar-enfermeria-telefonos/grupos-de-whatsapp" target="_blank" rel="noopener"><span class="ic">WA</span><span><span class="t">Grupos de WhatsApp</span><span class="d">Uno por año</span></span></a>
+      <a class="tile" href="https://sites.google.com/view/sumar-enfermeria-telefonos/telefonos-y-correos" target="_blank" rel="noopener"><span class="ic">TC</span><span><span class="t">Teléfonos y correos</span><span class="d">Cátedras e institución</span></span></a>
+    </div>
+  </div>
+</section>
 
 <header class="hero" id="inicio">
   <div class="wrap">
